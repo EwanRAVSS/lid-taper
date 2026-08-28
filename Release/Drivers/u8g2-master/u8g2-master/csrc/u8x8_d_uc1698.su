@@ -1,0 +1,4 @@
+../Drivers/u8g2-master/u8g2-master/csrc/u8x8_d_uc1698.c:91:9:u8x8_d_uc1698u_common	40	static
+../Drivers/u8g2-master/u8g2-master/csrc/u8x8_d_uc1698.c:322:9:u8x8_d_uc1698_160x160	16	static
+../Drivers/u8g2-master/u8g2-master/csrc/u8x8_d_uc1698.c:376:9:u8x8_d_uc1698u_common2	64	static
+../Drivers/u8g2-master/u8g2-master/csrc/u8x8_d_uc1698.c:576:9:u8x8_d_uc1698_240x64	24	static
